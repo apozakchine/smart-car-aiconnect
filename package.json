@@ -1,0 +1,27 @@
+{
+  "name": "smart-car-aiconnect",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo: a connected-car assistant on AI Connect with passkey-gated commands and an iOS companion.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c blue,green \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
+    "bundle": "node scripts/make-deploy-bundle.mjs",
+    "bundle:php": "node scripts/make-php-package.mjs",
+    "test:php": "php php/tests/run.php"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

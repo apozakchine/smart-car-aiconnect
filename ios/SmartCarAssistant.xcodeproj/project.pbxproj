@@ -1,0 +1,533 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0559A13762AF883CCE5AF61B /* VisitorID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E4AB6E6DCFBA0A7C7A38C88 /* VisitorID.swift */; };
+		137FD5B80BAA3BDEC75E310F /* WebViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6119D9BFE507094C7B081713 /* WebViewContainer.swift */; };
+		31FD83A4D67C66038B759572 /* CarActivityWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 19A1279A096442BE06D38A22 /* CarActivityWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4EE7779BC3C6DE566C13A7BF /* CarActivityWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378BC1ABC7AC97F0DB1D915F /* CarActivityWidgetBundle.swift */; };
+		8319FD80C88D056D1F86C41F /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = D44ED36D4B834BCD4409FB63 /* AppConfig.swift */; };
+		937E9807DEABCC974DF9C0F2 /* SmartCarAssistantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EAF58381CAE98F99C834C37 /* SmartCarAssistantApp.swift */; };
+		96A9B240DDA13A03E6883208 /* CarActivityMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 770F66D6A64149C6ED555028 /* CarActivityMessage.swift */; };
+		A24F1742B276E7F0F226522E /* CarActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC039A8AD14AB171A4340CE /* CarActivityManager.swift */; };
+		A447538A86EEEFCB3D1EF2BC /* CarActivityLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E703694DBE4DA633519A60 /* CarActivityLiveActivity.swift */; };
+		B09B97531895E7BC2C5C84D8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0390029327A6CADCDF2EE0FE /* ContentView.swift */; };
+		C02D7387BF4CB8BE2DDF67B4 /* CarActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3A2397B2717911637D07EB /* CarActivityAttributes.swift */; };
+		CA9FA961ECDAA87845AB370B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7F522B94F3AEB891F2FE8345 /* Assets.xcassets */; };
+		F5DDB7B59241FA551DE4DE3B /* CarActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3A2397B2717911637D07EB /* CarActivityAttributes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		274E7EDAF5D70BD722D1856F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FC9992C66B662A2496450119 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 675DB7E376CAF09C3C009743;
+			remoteInfo = CarActivityWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8372973D0ABBCBE09FF3764F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				31FD83A4D67C66038B759572 /* CarActivityWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0390029327A6CADCDF2EE0FE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		03DA97928D8FAC2E069D97D9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		16E703694DBE4DA633519A60 /* CarActivityLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarActivityLiveActivity.swift; sourceTree = "<group>"; };
+		19A1279A096442BE06D38A22 /* CarActivityWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CarActivityWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		278782AC102C5DC0B680952F /* SmartCarAssistant.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SmartCarAssistant.entitlements; sourceTree = "<group>"; };
+		2EAF58381CAE98F99C834C37 /* SmartCarAssistantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartCarAssistantApp.swift; sourceTree = "<group>"; };
+		2EC039A8AD14AB171A4340CE /* CarActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarActivityManager.swift; sourceTree = "<group>"; };
+		378BC1ABC7AC97F0DB1D915F /* CarActivityWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarActivityWidgetBundle.swift; sourceTree = "<group>"; };
+		6119D9BFE507094C7B081713 /* WebViewContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewContainer.swift; sourceTree = "<group>"; };
+		770F66D6A64149C6ED555028 /* CarActivityMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarActivityMessage.swift; sourceTree = "<group>"; };
+		7E3A2397B2717911637D07EB /* CarActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarActivityAttributes.swift; sourceTree = "<group>"; };
+		7F522B94F3AEB891F2FE8345 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9E4AB6E6DCFBA0A7C7A38C88 /* VisitorID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitorID.swift; sourceTree = "<group>"; };
+		A6C2EB1855BFB685FE5FB38A /* SmartCarAssistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartCarAssistant.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C814CAD763DAF1463E16AA79 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D44ED36D4B834BCD4409FB63 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		22FBB40F775F6D0C6471C3FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC0EDBD43F3E18CBB9EEDC91 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6BB188222D3DFD85D6632E59 /* SmartCarAssistant */ = {
+			isa = PBXGroup;
+			children = (
+				9BFFACA2762C183E2C4F770A /* SmartCarAssistant */,
+				75E593C99D131A31BEF36379 /* CarActivityWidget */,
+				6F6DD03FA0CC47CA1EF2D321 /* Shared */,
+				B79031F513BDBFE20EE597A2 /* Products */,
+			);
+			name = SmartCarAssistant;
+			sourceTree = "<group>";
+		};
+		6F6DD03FA0CC47CA1EF2D321 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				7E3A2397B2717911637D07EB /* CarActivityAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		75E593C99D131A31BEF36379 /* CarActivityWidget */ = {
+			isa = PBXGroup;
+			children = (
+				378BC1ABC7AC97F0DB1D915F /* CarActivityWidgetBundle.swift */,
+				16E703694DBE4DA633519A60 /* CarActivityLiveActivity.swift */,
+				C814CAD763DAF1463E16AA79 /* Info.plist */,
+			);
+			path = CarActivityWidget;
+			sourceTree = "<group>";
+		};
+		9BFFACA2762C183E2C4F770A /* SmartCarAssistant */ = {
+			isa = PBXGroup;
+			children = (
+				2EAF58381CAE98F99C834C37 /* SmartCarAssistantApp.swift */,
+				0390029327A6CADCDF2EE0FE /* ContentView.swift */,
+				6119D9BFE507094C7B081713 /* WebViewContainer.swift */,
+				2EC039A8AD14AB171A4340CE /* CarActivityManager.swift */,
+				770F66D6A64149C6ED555028 /* CarActivityMessage.swift */,
+				D44ED36D4B834BCD4409FB63 /* AppConfig.swift */,
+				9E4AB6E6DCFBA0A7C7A38C88 /* VisitorID.swift */,
+				7F522B94F3AEB891F2FE8345 /* Assets.xcassets */,
+				03DA97928D8FAC2E069D97D9 /* Info.plist */,
+				278782AC102C5DC0B680952F /* SmartCarAssistant.entitlements */,
+			);
+			path = SmartCarAssistant;
+			sourceTree = "<group>";
+		};
+		B79031F513BDBFE20EE597A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A6C2EB1855BFB685FE5FB38A /* SmartCarAssistant.app */,
+				19A1279A096442BE06D38A22 /* CarActivityWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		675DB7E376CAF09C3C009743 /* CarActivityWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C1ABBEB7B07EA851FFD05EA /* Build configuration list for PBXNativeTarget "CarActivityWidget" */;
+			buildPhases = (
+				5F5DF0DAE653F78D300E5488 /* Sources */,
+				DC0EDBD43F3E18CBB9EEDC91 /* Frameworks */,
+				0C2B05E7DDEC5B00171B8948 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CarActivityWidget;
+			productName = CarActivityWidget;
+			productReference = 19A1279A096442BE06D38A22 /* CarActivityWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F24906A9755C55E48116B197 /* SmartCarAssistant */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F199E781AA8CC7FA340EC2B4 /* Build configuration list for PBXNativeTarget "SmartCarAssistant" */;
+			buildPhases = (
+				7D2EADF2D0B4276D38B82E36 /* Sources */,
+				22FBB40F775F6D0C6471C3FE /* Frameworks */,
+				620055B69DA76B07FA101DCE /* Resources */,
+				8372973D0ABBCBE09FF3764F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				60923517E31A99264D38FA7E /* PBXTargetDependency */,
+			);
+			name = SmartCarAssistant;
+			productName = SmartCarAssistant;
+			productReference = A6C2EB1855BFB685FE5FB38A /* SmartCarAssistant.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FC9992C66B662A2496450119 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					675DB7E376CAF09C3C009743 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					F24906A9755C55E48116B197 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E515EFBCD503C82DC864FB19 /* Build configuration list for PBXProject "SmartCarAssistant" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6BB188222D3DFD85D6632E59 /* SmartCarAssistant */;
+			productRefGroup = B79031F513BDBFE20EE597A2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F24906A9755C55E48116B197 /* SmartCarAssistant */,
+				675DB7E376CAF09C3C009743 /* CarActivityWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0C2B05E7DDEC5B00171B8948 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		620055B69DA76B07FA101DCE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA9FA961ECDAA87845AB370B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5F5DF0DAE653F78D300E5488 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EE7779BC3C6DE566C13A7BF /* CarActivityWidgetBundle.swift in Sources */,
+				A447538A86EEEFCB3D1EF2BC /* CarActivityLiveActivity.swift in Sources */,
+				C02D7387BF4CB8BE2DDF67B4 /* CarActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D2EADF2D0B4276D38B82E36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				937E9807DEABCC974DF9C0F2 /* SmartCarAssistantApp.swift in Sources */,
+				B09B97531895E7BC2C5C84D8 /* ContentView.swift in Sources */,
+				137FD5B80BAA3BDEC75E310F /* WebViewContainer.swift in Sources */,
+				A24F1742B276E7F0F226522E /* CarActivityManager.swift in Sources */,
+				96A9B240DDA13A03E6883208 /* CarActivityMessage.swift in Sources */,
+				8319FD80C88D056D1F86C41F /* AppConfig.swift in Sources */,
+				0559A13762AF883CCE5AF61B /* VisitorID.swift in Sources */,
+				F5DDB7B59241FA551DE4DE3B /* CarActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		60923517E31A99264D38FA7E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 675DB7E376CAF09C3C009743 /* CarActivityWidget */;
+			targetProxy = 274E7EDAF5D70BD722D1856F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3CF8F805615E118C9F8B9BDA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 854RZUE99L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CarActivityWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Car Activity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apozakshin.aiconnect.car.test.live-activity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "AI Connect Live Activity Development";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		696ECDF1B66BBF582FFC9248 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CAR_WEB_HOST = carassist.nostoryboardsatall.com;
+				CODE_SIGN_ENTITLEMENTS = SmartCarAssistant/SmartCarAssistant.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 854RZUE99L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SmartCarAssistant/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Smart Car";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apozakshin.aiconnect.car.test;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "AI Connect Car Helper Development";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		81C9FAED7E541D3D3232F78C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CAR_WEB_HOST = "REPLACE-ME.example.com";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8C8F6AC916DF0D57AE96C3DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CAR_WEB_HOST = "REPLACE-ME.example.com";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B4322EE324B4DA3FD5360B33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 854RZUE99L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CarActivityWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Car Activity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apozakshin.aiconnect.car.test.live-activity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "AI Connect Live Activity Distribution";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E7E752A94F3AF9C2264D4C34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CAR_WEB_HOST = carassist.nostoryboardsatall.com;
+				CODE_SIGN_ENTITLEMENTS = SmartCarAssistant/SmartCarAssistant.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 854RZUE99L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SmartCarAssistant/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Smart Car";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apozakshin.aiconnect.car.test;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "AI Connect Car Helper Distribution";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C1ABBEB7B07EA851FFD05EA /* Build configuration list for PBXNativeTarget "CarActivityWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CF8F805615E118C9F8B9BDA /* Debug */,
+				B4322EE324B4DA3FD5360B33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E515EFBCD503C82DC864FB19 /* Build configuration list for PBXProject "SmartCarAssistant" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81C9FAED7E541D3D3232F78C /* Debug */,
+				8C8F6AC916DF0D57AE96C3DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F199E781AA8CC7FA340EC2B4 /* Build configuration list for PBXNativeTarget "SmartCarAssistant" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				696ECDF1B66BBF582FFC9248 /* Debug */,
+				E7E752A94F3AF9C2264D4C34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FC9992C66B662A2496450119 /* Project object */;
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+xcuserdata/
+DerivedData/
+ios/build/
+*.xcuserstate
+deploy/bundle/
+deploy/php-package/
+deploy/*.zip
+php/_car/config.php
+php/_car/storage/*
+!php/_car/storage/.htaccess
+!php/_car/storage/.gitkeep

@@ -1,6 +1,6 @@
 ---
 name: aiconnect-ios-webview
-description: Wrap a website that uses AI Connect in a native iOS app (SwiftUI or UIKit, WKWebView) and make it work there: handle the missing AI Wallet, the sign-in window, passkeys and Face ID for verify rules (Associated Domains, developer mode, App-Bound Domains), and a safe JS-to-Swift bridge for features such as Live Activities. Use when building or reviewing an iOS app that embeds an AI Connect site, when sign-in opens Safari and never returns, when a passkey prompt ends as Cancelled inside the app, or when the user mentions WKWebView, SwiftUI wrapper, Live Activity, window.open, apple-app-site-association or Associated Domains.
+description: "Wrap a website that uses AI Connect in a native iOS app (SwiftUI or UIKit, WKWebView) and make it work there: handle the missing AI Wallet, the sign-in window, passkeys and Face ID for verify rules (Associated Domains, developer mode, App-Bound Domains), and a safe JS-to-Swift bridge for features such as Live Activities. Use when building or reviewing an iOS app that embeds an AI Connect site, when sign-in opens Safari and never returns, when a passkey prompt ends as Cancelled inside the app, or when the user mentions WKWebView, SwiftUI wrapper, Live Activity, window.open, apple-app-site-association or Associated Domains."
 metadata:
   author: apozakchine
   version: "0.1.0"
